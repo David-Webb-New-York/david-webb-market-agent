@@ -198,5 +198,15 @@
     "closedDealerListings4wk": 99,
     "dealerAskingMedian": 24000,
     "recentSalesMedian": 31262
+  },
+  {
+    "date": "2026-12-01",
+    "auctionRecords": 4608,
+    "dealerRecords": 1894,
+    "activeDealerListings": 1574,
+    "newDealerListings1wk": 11,
+    "closedDealerListings4wk": 110,
+    "dealerAskingMedian": 24000,
+    "recentSalesMedian": 31262
   }
 ]
