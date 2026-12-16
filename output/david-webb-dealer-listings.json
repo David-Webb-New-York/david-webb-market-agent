@@ -8077,9 +8077,9 @@
     "asking_price_usd": 65000,
     "source": "1stdibs",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-12",
-    "times_seen": 18,
-    "status": "inactive",
+    "last_seen": "2026-12-16",
+    "times_seen": 19,
+    "status": "active",
     "_source_snapshot": {
       "piece_name": "David Webb Hammered Pendant Necklace",
       "category": "necklace",
