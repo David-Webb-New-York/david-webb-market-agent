@@ -1,12 +1,12 @@
-# David Webb Secondary Market — 2026-12-15
+# David Webb Secondary Market — 2026-12-21
 
 ## Executive Summary
 
-As of December 15, 2026, the David Webb secondary market is closing out the year with genuine momentum on both sides of the ledger: 47 auction lots have cleared in the past 60 days at a median hammer of $38,400, while 1,603 active dealer listings carry a median ask of $24,000 across a base of 1,947 tracked dealer records. The gap between those two medians is worth watching, as it suggests auction venues continue to command a meaningful premium over estate and marketplace channels for comparable material. The most dramatic proof of that dynamic came at Christie's and Sotheby's on December 8–9, where a Webb Emerald, Sapphire and Diamond Brooch realized $268,800 and the 'À Cheval' Diamond Necklace-Bracelet Combination brought $243,200 — both well above anything currently on offer in the dealer channel. On the inventory side, 40 new dealer listings entered the market this week, led by a Burma Sapphire Diamond Ring at $99,500 through Rive Gauche Jewelry, while 117 listings closed over the past four weeks, pointing to healthy absorption as the holiday selling season peaks.
+As of 21 December 2026, the David Webb secondary market is closing the year on a firm note: 47 auction lots cleared in the past 60 days at a median hammer of $38,400, with December's Christie's and Sotheby's sessions producing the most consequential results — led by a $268,800 Emerald, Sapphire and Diamond Brooch at Christie's on 8 December and a $243,200 'À Cheval' Diamond Necklace-Bracelet Combination at Sotheby's the following day. On the dealer side, the 130 listings closed over the past four weeks substantially outpace the 28 new listings that entered inventory this week, suggesting healthy demand absorption against a restrained supply of fresh consignments. Active dealer inventory stands at 1,595 pieces with a $24,000 median ask, and the week's most ambitious new entry is The Back Vault's 18K yellow gold Emerald Cabochon, Ruby and Diamond Bracelet at $190,000. The detailed category and dealer breakdowns that follow reflect a market where high-quality, statement pieces continue to command a meaningful premium over the broader inventory median at both auction and retail.
 
 ## Currently Available
 
-_1,603 active listings across all tracked dealer marketplaces (estate jewelers, 1stDibs, Sotheby's Buy Now, The RealReal), with a combined asking-price total of $55,065,337. This section is dealer inventory only — there is currently no live, biddable David Webb auction inventory to track; every auction-history record on file is a completed, historical sale (see "Recent Auction Sales" below)._
+_1,595 active listings across all tracked dealer marketplaces (estate jewelers, 1stDibs, Sotheby's Buy Now, The RealReal), with a combined asking-price total of $55,111,574. This section is dealer inventory only — there is currently no live, biddable David Webb auction inventory to track; every auction-history record on file is a completed, historical sale (see "Recent Auction Sales" below)._
 
 _That combined total is a sum of current asking prices, not an appraisal or a market valuation — it will run high wherever the same physical piece is listed on more than one platform (see Data-Quality Caveats)._
 
@@ -17,48 +17,48 @@ xychart-beta
     title "Current dealer inventory by asking price"
     x-axis ["Under $5K", "$5K–$15K", "$15K–$30K", "$30K–$60K", "$60K–$120K", "$120K+"]
     y-axis "Listings" 0 --> 600
-    bar [44, 384, 490, 406, 147, 66]
+    bar [45, 377, 487, 406, 146, 68]
 ```
 
 **By category**
 
 | Category | Count | Min | Median | Max |
 |---|---|---|---|---|
-| Earrings | 477 | $1,900 | $17,800 | $227,500 |
-| Ring | 352 | $3,100 | $19,100 | $375,000 |
-| Bracelet | 324 | $3,200 | $43,300 | $280,000 |
-| Necklace | 215 | $3,500 | $39,500 | $345,000 |
-| Brooch | 133 | $3,080 | $24,500 | $114,400 |
-| Cufflinks | 27 | $2,250 | $6,400 | $14,800 |
+| Earrings | 474 | $1,900 | $17,800 | $227,500 |
+| Ring | 348 | $3,100 | $19,100 | $375,000 |
+| Bracelet | 323 | $3,200 | $43,000 | $280,000 |
+| Necklace | 215 | $3,500 | $39,750 | $345,000 |
+| Brooch | 132 | $3,080 | $24,400 | $114,400 |
+| Cufflinks | 28 | $2,250 | $6,050 | $14,800 |
 | Other | 9 | $8,100 | $37,500 | $150,000 |
 
 **By dealer**
 
-_26 dealer(s) currently carry David Webb pieces — showing the top 20 by listing count, the rest bucketed into "Other" below._
+_23 dealer(s) currently carry David Webb pieces — showing the top 20 by listing count, the rest bucketed into "Other" below._
 
 | Dealer | Active Listings | Median Asking |
 |---|---|---|
 | The Back Vault | 954 | $24,000 |
-| The RealReal | 120 | $13,246 |
-| Oak Gem | 106 | $28,500 |
+| The RealReal | 116 | $13,498 |
+| Oak Gem | 110 | $27,500 |
 | Eric Originals & Antiques | 80 | $29,625 |
 | Yafa Signed Jewels | 55 | $55,000 |
-| Greenleaf & Crosby | 51 | $32,500 |
-| Wilson's Estate Jewelry | 37 | $11,800 |
-| Saidian & Sons | 31 | $38,000 |
+| Greenleaf & Crosby | 46 | $30,000 |
+| Wilson's Estate Jewelry | 38 | $11,025 |
+| Saidian & Sons | 32 | $39,000 |
 | Sotheby's (Buy Now) | 28 | $17,250 |
-| Legacy Vintage Jewels | 17 | $80,000 |
+| Legacy Vintage Jewels | 16 | $67,500 |
 | Macklowe Gallery | 12 | $35,000 |
 | Estate Diamond Jewelry | 9 | $15,000 |
 | Joseph Saidian and Sons | 8 | $107,500 |
 | Kentshire | 6 | $36,000 |
 | Louis Martin | 4 | $24,500 |
+| Eric Originals and Antiques LTD | 3 | $18,970 |
 | A. Brandt + Son | 3 | $14,995 |
 | Lawrence Jeffrey | 3 | $9,800 |
-| Eric Originals and Antiques LTD | 3 | $18,000 |
 | Select Antique Jewelry Inc | 2 | $58,000 |
-| The Estate Watch and Jewelry Company | 2 | $31,250 |
-| Other (6 additional dealers) | 6 | $21,919 |
+| ISKENDERIAN | 1 | $133,900 |
+| Other (3 additional dealers) | 3 | $48,100 |
 
 ## Trends by Motif & Material
 
@@ -85,58 +85,104 @@ _Tags are keyword-matched from each piece's own listing text against David Webb'
 
 | Tag | Count | Min | Median | Max |
 |---|---|---|---|---|
-| [Enamel](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Enamel) | 493 | $3,080 | $20,700 | $289,500 |
-| [Carved Hardstone](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Carved%20Hardstone) | 290 | $3,850 | $34,700 | $289,500 |
-| [Cabochon](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Cabochon) | 263 | $3,200 | $27,300 | $240,500 |
-| [Animal/Creature](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Animal%2FCreature) | 239 | $3,100 | $20,700 | $280,000 |
+| [Enamel](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Enamel) | 492 | $2,900 | $20,650 | $289,500 |
+| [Carved Hardstone](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Carved%20Hardstone) | 286 | $3,850 | $35,000 | $289,500 |
+| [Cabochon](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Cabochon) | 264 | $3,200 | $27,300 | $240,500 |
+| [Animal/Creature](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Animal%2FCreature) | 234 | $3,100 | $21,050 | $280,000 |
 | [Hammered Gold](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Hammered%20Gold) | 178 | $3,595 | $22,500 | $143,000 |
-| [Cuff/Bangle](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Cuff%2FBangle) | 174 | $3,200 | $37,300 | $250,200 |
-| [1970s](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=1970s) | 146 | $3,100 | $27,250 | $289,500 |
+| [Cuff/Bangle](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Cuff%2FBangle) | 175 | $3,200 | $37,300 | $250,200 |
+| [1970s](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=1970s) | 145 | $3,100 | $27,500 | $289,500 |
 | [1960s](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=1960s) | 88 | $3,100 | $29,750 | $265,000 |
-| [Rock Crystal](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Rock%20Crystal) | 65 | $4,800 | $37,000 | $225,000 |
-| [1980s](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=1980s) | 59 | $4,250 | $22,700 | $81,200 |
+| [Rock Crystal](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Rock%20Crystal) | 64 | $4,800 | $38,000 | $225,000 |
+| [1980s](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=1980s) | 58 | $4,250 | $22,700 | $81,200 |
 | [Bombé](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Bomb%C3%A9) | 54 | $6,400 | $18,150 | $214,500 |
-| [Door Knocker](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Door%20Knocker) | 50 | $6,970 | $21,750 | $214,500 |
+| [Door Knocker](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Door%20Knocker) | 49 | $9,500 | $22,700 | $214,500 |
 | [Zodiac](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Zodiac) | 22 | $4,250 | $15,850 | $64,300 |
 | [Maltese Cross](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Maltese%20Cross) | 13 | $27,300 | $35,700 | $65,000 |
 | [Shell/Starfish](https://david-webb-new-york.github.io/david-webb-market-agent/?tag=Shell%2FStarfish) | 13 | $7,200 | $13,500 | $30,700 |
 
 ## New in the Last Week
 
-_40 dealer listing(s) first seen in the last 7 days, across all sources and price points — showing the 20 biggest by price._
+_28 dealer listing(s) first seen in the last 7 days, across all sources and price points — showing the 20 biggest by price._
 
 | Piece | Category | Dealer | Price | Date |
 |---|---|---|---|---|
+| [David Webb 18K Yellow Gold Green Emerald Cabochon, Ruby and Diamond Bracelet](https://www.1stdibs.com/jewelry/bracelets/retro-bracelets/david-webb-18k-yellow-gold-green-emerald-cabochon-ruby-diamond-bracelet/id-j_16431972/) | Bracelet | The Back Vault | $190,000 | 2026-12-16 |
 | [David Webb Burma Sapphire Diamond Ring](https://www.1stdibs.com/jewelry/rings/engagement-rings/david-webb-burma-sapphire-diamond-ring/id-j_29600372/) | Ring | Rive Gauche Jewelry | $99,500 | 2026-12-15 |
-| [David Webb Diamond Tennis Bracelet 18k Yellow Gold ~19.3ctw 45g Semi Flex Bangle](https://www.1stdibs.com/jewelry/bracelets/tennis-bracelets/david-webb-diamond-tennis-bracelet-18k-yellow-gold-193ctw-45g-semi-flex-bangle/id-j_30635702/) | Bracelet | Cook County Buyers Inc. | $95,000 | 2026-12-11 |
-| [David Webb Vintage 18K Yellow Gold Chain Necklace and Bracelet Set 318.1 Grams](https://www.1stdibs.com/jewelry/necklaces/chain-necklaces/david-webb-vintage-18k-yellow-gold-chain-necklace-bracelet-set-3181-grams/id-j_30300182/) | Bracelet | 47 Jewelry Inc | $86,880 | 2026-12-12 |
-| [David Webb Faceted Coral Black Onyx 18k Yellow Gold Necklace](https://www.1stdibs.com/jewelry/necklaces/beaded-necklaces/david-webb-faceted-coral-black-onyx-18k-yellow-gold-necklace/id-j_19912132/) | Necklace | Select Antique Jewelry Inc | $73,338 | 2026-12-11 |
-| [18K 17.70ctw Diamond Revelry Collar Necklace](https://www.therealreal.com/products/jewelry/necklaces/choker/david-webb-18k-17-70ctw-diamond-revelry-collar-necklace-xm39v) | Necklace | The RealReal | $65,000 | 2026-12-08 |
-| [David Webb Aquamarine, Sapphire and Diamond Platinum](https://www.1stdibs.com/jewelry/rings/engagement-rings/david-webb-aquamarine-sapphire-diamond-platinum/id-j_31528752/) | Other | JC Estate Jewelry | $48,100 | 2026-12-12 |
-| [David Webb Vintage 97.20 Grams Enamel and 18 Karat Yellow Gold Link Bracelet](https://www.1stdibs.com/jewelry/bracelets/link-bracelets/david-webb-vintage-9720-grams-enamel-18-karat-yellow-gold-link-bracelet/id-j_25895032/) | Bracelet | 47 Jewelry Inc | $37,500 | 2026-12-12 |
-| [David Webb Diamond Gold Textured Bracelet](https://www.1stdibs.com/jewelry/bracelets/more-bracelets/david-webb-diamond-gold-textured-bracelet/id-j_14254272/) | Bracelet | Jewelerette & Co. | $37,000 | 2026-12-12 |
-| [Vintage 1960s David Webb Double Head Leopard Diamond Ring](https://ericoriginals.com/products/vintage-1960s-david-webb-double-head-leopard-diamond-ring) | Ring | Eric Originals & Antiques | $35,750 | 2026-12-12 |
-| [David Webb Sapphire and Diamond Earrings](https://saidiansons.com/products/david-webb-sapphire-and-diamond-earrings) | Earrings | Saidian & Sons | $35,000 | 2026-12-11 |
+| [18k Yellow Gold Platinum Diamond Pendant Necklace](https://greenleafcrosby.com/products/david-webb-gold-platinum-diamond-pendant-necklace) | Necklace | Greenleaf & Crosby | $85,000 | 2026-12-21 |
+| [David Webb 18K Yellow Gold Multi Gem And Diamond Collar Necklace](https://www.1stdibs.com/jewelry/necklaces/choker-necklaces/david-webb-18k-yellow-gold-multi-gem-diamond-collar-necklace/id-j_20059122/) | Necklace | The Back Vault | $84,000 | 2026-12-16 |
+| [David Webb 18K Yellow Gold Long Chain Link Necklace](https://www.1stdibs.com/jewelry/necklaces/link-necklaces/david-webb-18k-yellow-gold-long-chain-link-necklace/id-j_22309722/) | Necklace | The Back Vault | $61,800 | 2026-12-16 |
+| [David Webb 18k Yellow Gold and Platinum Diamond Bombe Bracelet](https://www.1stdibs.com/jewelry/bracelets/modern-bracelets/david-webb-18k-yellow-gold-platinum-diamond-bombe-bracelet/id-j_19273032/) | Bracelet | The Back Vault | $60,000 | 2026-12-16 |
+| [David Webb 18K Yellow Gold Cuff Nugget Texture Bracelet](https://www.1stdibs.com/jewelry/bracelets/clamper-bracelets/david-webb-18k-yellow-gold-cuff-nugget-texture-bracelet/id-j_22531152/) | Bracelet | The Back Vault | $57,750 | 2026-12-16 |
+| [David Webb 18k Gold & Platinum Turquoise and Diamond Clip-On Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/david-webb-18k-gold-platinum-turquoise-diamond-clip-on-earrings/id-j_30451422/) | Earrings | Legacy Vintage Jewels | $55,000 | 2026-12-18 |
+| [David Webb 18K Yellow Gold Coral and Diamond 1960's Bracelet](https://www.1stdibs.com/jewelry/bracelets/link-bracelets/david-webb-18k-yellow-gold-coral-diamond-1960s-bracelet/id-j_13085002/) | Bracelet | The Back Vault | $52,000 | 2026-12-16 |
+| [David Webb Black Enamel and Diamond Pendant Necklace](https://saidiansons.com/products/david-webb-black-enamel-and-diamond-pendant-necklace) | Necklace | Saidian & Sons | $45,000 | 2026-12-18 |
 | [David Webb Sapphire and Diamond Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/david-webb-sapphire-diamond-earrings/id-j_31562962/) | Earrings | Joseph Saidian and Sons | $35,000 | 2026-12-15 |
 | [David Webb 18K Yellow Gold & Platinum Baroque Pearl and Diamond Cuff Bracelet](https://www.1stdibs.com/jewelry/bracelets/cuff-bracelets/david-webb-18k-yellow-gold-platinum-baroque-pearl-diamond-cuff-bracelet/id-j_26743642/) | Bracelet | The Estate Watch and Jewelry Company | $34,000 | 2026-12-15 |
-| [Diamond Hammered Cuff Bracelet](https://www.therealreal.com/products/jewelry/bracelets/cuff/david-webb-diamond-hammered-cuff-bracelet-xlzdp) | Bracelet | The RealReal | $29,995 | 2026-12-12 |
-| [18K 5.60ctw Diamond Strap Clip-On Earrings](https://www.therealreal.com/products/details/jewelry/earrings/clip-on/david-webb-18k-5-60ctw-diamond-strap-clip-on-earrings-u7k7b) | Earrings | The RealReal | $28,995 | 2026-12-08 |
+| [David Webb 18K Yellow Gold Nugget Diamond Articulated Bracelet](https://www.1stdibs.com/jewelry/bracelets/modern-bracelets/david-webb-18k-yellow-gold-nugget-diamond-articulated-bracelet/id-j_15703252/) | Bracelet | The Back Vault | $28,875 | 2026-12-16 |
 | [Platinum Emerald & Diamond Cocktail Ring](https://www.therealreal.com/products/details/jewelry/rings/cocktail-ring/david-webb-platinum-emerald-diamond-cocktail-ring-szq9s) | Ring | The RealReal | $27,690 | 2026-12-15 |
 | [18K Graduating Rope Link Necklace](https://www.therealreal.com/products/details/jewelry/necklaces/chain/david-webb-18k-graduating-rope-link-necklace-wzss6) | Necklace | The RealReal | $25,197 | 2026-12-15 |
-| [Vintage Enamel Mariner Link Necklace](https://www.therealreal.com/products/jewelry/bracelets/link/david-webb-vintage-enamel-mariner-link-necklace-sll4m) | Necklace | The RealReal | $23,745 | 2026-12-10 |
-| [David Webb 1980's Diamond 18 Karat Yellow Gold Platinum Vintage Stepped Cocktail Ring](https://wilsonsestatejewelry.com/products/david-webb-1980s-diamond-18-karat-yellow-gold-platinum-vintage-stepped-cocktail-ring) | Ring | Wilson's Estate Jewelry | $23,650 | 2026-12-10 |
+| [3.36ctw Diamond & Enamel Cocktail Ring](https://www.therealreal.com/products/jewelry/rings/cocktail-ring/david-webb-3-36ctw-diamond-enamel-cocktail-ring-xsevm) | Ring | The RealReal | $24,500 | 2026-12-18 |
 | [David Webb Vintage Rock Crystal, Diamond And Enamel Ring, Circa 1980](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-vintage-rock-crystal-diamond-enamel-ring-circa-1980/id-j_29299612/) | Ring | Moira Fine Jewellery | $23,578 | 2026-12-15 |
-| [18K Diamond V Inset Hexagonal Doorknocker Earrings](https://www.therealreal.com/products/jewelry/earrings/clip-on/david-webb-18k-diamond-v-inset-hexagonal-doorknocker-earrings-xm3i2) | Earrings | The RealReal | $23,500 | 2026-12-12 |
+| [18K 2.50ctw Diamond & Enamel Convertible Brooch](https://www.therealreal.com/products/jewelry/brooches/pendant/david-webb-18k-2-50ctw-diamond-enamel-convertible-brooch-xh2us) | Brooch | The RealReal | $21,500 | 2026-12-15 |
+| [18K 6.25ctw Diamond City Lights Ring](https://www.therealreal.com/products/details/jewelry/rings/cocktail-ring/david-webb-18k-6-25ctw-diamond-city-lights-ring-xlz91) | Ring | The RealReal | $18,500 | 2026-12-15 |
+| [18K 2.60ctw Diamond & Enamel Large Octagonal Buckle Cocktail Ring](https://www.therealreal.com/products/details/jewelry/rings/cocktail-ring/david-webb-18k-2-60ctw-diamond-enamel-large-octagonal-buckle-cocktail-ring-wqc3g) | Ring | The RealReal | $16,500 | 2026-12-15 |
 
-_...and 20 more. [See the full list in the live dashboard](https://david-webb-new-york.github.io/david-webb-market-agent/?type=dealer)._
+_...and 8 more. [See the full list in the live dashboard](https://david-webb-new-york.github.io/david-webb-market-agent/?type=dealer)._
 
 ## Closed / Sold in the Last 4 Weeks
 
-_117 dealer listing(s) delisted in the last 28 days — "closed" usually but not always means sold (see Data-Quality Caveats)._
+_130 dealer listing(s) delisted in the last 28 days — "closed" usually but not always means sold (see Data-Quality Caveats)._
 
 | Piece | Category | Dealer | Price | Date |
 |---|---|---|---|---|
-| [David Webb 20.00 Carat Diamond Cluster Earrings](https://www.1stdibs.com/jewelry/earrings/drop-earrings/david-webb-2000-carat-diamond-cluster-earrings/id-j_29735012/) | Earrings | Eric Originals and Antiques LTD | $213,000 | 2026-11-17 |
+| [David Webb Multigem and Diamond Floral Gold Brooch](https://www.1stdibs.com/jewelry/brooches/brooches/david-webb-multigem-diamond-floral-gold-brooch/id-j_29572672/) | Brooch | Legacy Vintage Jewels | $125,000 | 2026-09-03 |
+| [David Webb Burma Sapphire Diamond Ring](https://www.1stdibs.com/jewelry/rings/engagement-rings/david-webb-burma-sapphire-diamond-ring/id-j_29600372/) | Ring | Rive Gauche Jewelry | $99,500 | 2026-12-15 |
+| [David Webb Bird Brooch with Sapphire, Emerald, Ruby, and Diamonds](https://www.1stdibs.com/jewelry/brooches/brooches/david-webb-bird-brooch-sapphire-emerald-ruby-diamonds/id-j_25153132/) | Brooch | Legacy Vintage Jewels | $80,000 | 2026-08-12 |
+| [David Webb Carved Jade Diamond and Ruby Seahorse Brooch](https://www.1stdibs.com/jewelry/brooches/brooches/david-webb-carved-jade-diamond-ruby-seahorse-brooch/id-j_29572622/) | Brooch | Legacy Vintage Jewels | $80,000 | 2026-08-18 |
+| [David Webb 18k Gold & Platinum Turquoise and Diamond Clip-On Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/david-webb-18k-gold-platinum-turquoise-diamond-clip-on-earrings/id-j_30451422/) | Earrings | Legacy Vintage Jewels | $55,000 | 2026-12-18 |
+| [David Webb Coral, Diamond & Emerald Ring](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-coral-diamond-emerald-ring/id-j_25900962/) | Ring | 66 mint | $47,850 | 2026-08-31 |
+| [David Webb Emerald & Diamond Ring](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-emerald-diamond-ring/id-j_24963432/) | Ring | Legacy Vintage Jewels | $40,000 | 2026-08-25 |
+| [David Webb Carved Jade & Diamond Disc Brooch](https://www.1stdibs.com/jewelry/brooches/brooches/david-webb-carved-jade-diamond-disc-brooch/id-j_25550452/) | Brooch | Legacy Vintage Jewels | $30,000 | 2026-08-19 |
+| [18K Turquoise, Ruby & Diamond Chimera Brooch](https://www.therealreal.com/products/details/jewelry/brooches/pin/david-webb-18k-turquoise-ruby-diamond-chimera-brooch-vrs9h) | Brooch | The RealReal | $26,995 | 2026-09-21 |
+| [David Webb Star Natural Star Sapphire & Diamond Ring](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-star-natural-star-sapphire-diamond-ring/id-j_24981562/) | Ring | Legacy Vintage Jewels | $20,500 | 2026-08-13 |
+| [18K 2.01ctw Diamond & Enamel Cocktail Ring](https://www.therealreal.com/products/jewelry/rings/cocktail-ring/david-webb-18k-2-01ctw-diamond-enamel-cocktail-ring-uop9d) | Ring | The RealReal | $15,996 | 2026-08-12 |
+| [David Webb Cabochon Sapphire and Diamond Halo Dome Ring](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-cabochon-sapphire-diamond-halo-dome-ring/id-j_31518542/) | Ring | Legacy Vintage Jewels | $15,000 | 2026-12-18 |
+| [David Webb Half-Hoop Earrings](https://www.1stdibs.com/jewelry/earrings/hoop-earrings/david-webb-half-hoop-earrings/id-j_27356082/) | Earrings | Macklowe Gallery Jewelry | $13,500 | 2026-08-11 |
+| [18K Quartz & Diamond Cocktail Ring](https://www.therealreal.com/products/jewelry/rings/cocktail-ring/david-webb-18k-quartz-diamond-cocktail-ring-xsxol) | Ring | The RealReal | $12,500 | 2026-12-18 |
+| [Platinum 2.47ctw Diamond & Quartz Cocktail Ring](https://www.therealreal.com/products/details/jewelry/rings/cocktail-ring/david-webb-platinum-2-47ctw-diamond-quartz-cocktail-ring-xm2zt) | Ring | The RealReal | $9,495 | 2026-12-11 |
+| [18K Pearl Clip-On Earrings](https://www.therealreal.com/products/jewelry/earrings/clip-on/david-webb-18k-pearl-clip-on-earrings-wfxi5) | Earrings | The RealReal | $7,221 | 2026-10-06 |
+| [1.78ctw Diamond & Ruby Rhinoceros Pendant](https://www.therealreal.com/products/details/jewelry/necklaces/pendant-necklace/david-webb-1-78ctw-diamond-ruby-rhinoceros-pendant-v4xdg) | Necklace | The RealReal | $7,011 | 2026-09-22 |
+| [18K Swing Doorknocker Clip-On Earrings](https://www.therealreal.com/products/jewelry/earrings/clip-on/david-webb-18k-swing-doorknocker-clip-on-earrings-u7lys) | Earrings | The RealReal | $6,970 | 2026-08-12 |
+| [18K Nugget Clip-on Earrings](https://www.therealreal.com/products/jewelry/earrings/clip-on/david-webb-18k-nugget-clip-on-earrings-xcibb) | Earrings | The RealReal | $5,711 | 2026-11-13 |
+| [David Webb Platinum & 18K Yellow Gold White Enamel Dome Ring](https://thebackvault.com/products/david-webb-platinum-18k-yellow-gold-white-enamel-dome-ring-rr8659) | Ring | The Back Vault | $24,000 | 2026-08-07 |
+| [18K 25.73ctw Dyed Chalcedony, Diamond & Emerald Tiger Brooch Pendant](https://www.therealreal.com/products/jewelry/brooches/pendant/david-webb-18k-25-73ctw-dyed-chalcedony-diamond-emerald-tiger-brooch-pendant-t8761) | Necklace | The RealReal | $14,625 | 2026-08-12 |
+| [Vintage 1950s David Webb Gold Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/vintage-1950s-david-webb-gold-earrings/id-j_28206862/) | Earrings | Eric Originals and Antiques LTD | $11,500 | 2026-12-02 |
+| [David Webb 18K Yellow Gold Green Emerald Cabochon, Ruby and Diamond Bracelet](https://www.1stdibs.com/jewelry/bracelets/retro-bracelets/david-webb-18k-yellow-gold-green-emerald-cabochon-ruby-diamond-bracelet/id-j_16431972/) | Bracelet | The Back Vault | $190,000 | 2026-12-16 |
+| [David Webb Turquoise, Ruby, and Diamond Necklace](https://www.1stdibs.com/jewelry/necklaces/beaded-necklaces/david-webb-turquoise-ruby-diamond-necklace/id-j_25225442/) | Necklace | Legacy Vintage Jewels | $110,000 | 2026-08-10 |
+| [David Webb 18K Yellow Gold Multi Gem And Diamond Collar Necklace](https://www.1stdibs.com/jewelry/necklaces/choker-necklaces/david-webb-18k-yellow-gold-multi-gem-diamond-collar-necklace/id-j_20059122/) | Necklace | The Back Vault | $84,000 | 2026-12-16 |
+| [David Webb 18K Yellow Gold Long Chain Link Necklace](https://www.1stdibs.com/jewelry/necklaces/link-necklaces/david-webb-18k-yellow-gold-long-chain-link-necklace/id-j_22309722/) | Necklace | The Back Vault | $61,800 | 2026-12-16 |
+| [David Webb 18k Yellow Gold and Platinum Diamond Bombe Bracelet](https://www.1stdibs.com/jewelry/bracelets/modern-bracelets/david-webb-18k-yellow-gold-platinum-diamond-bombe-bracelet/id-j_19273032/) | Bracelet | The Back Vault | $60,000 | 2026-12-16 |
+| [David Webb 18K Yellow Gold Cuff Nugget Texture Bracelet](https://www.1stdibs.com/jewelry/bracelets/clamper-bracelets/david-webb-18k-yellow-gold-cuff-nugget-texture-bracelet/id-j_22531152/) | Bracelet | The Back Vault | $57,750 | 2026-12-16 |
+| [David Webb 18K Yellow Gold Coral and Diamond 1960's Bracelet](https://www.1stdibs.com/jewelry/bracelets/link-bracelets/david-webb-18k-yellow-gold-coral-diamond-1960s-bracelet/id-j_13085002/) | Bracelet | The Back Vault | $52,000 | 2026-12-16 |
+| [David Webb Gold Diamond Platinum Vintage Necklace](https://www.1stdibs.com/jewelry/necklaces/choker-necklaces/david-webb-gold-diamond-platinum-vintage-necklace/id-j_9584962/) | Necklace | The Back Vault | $46,160 | 2026-11-16 |
+| [David Webb Diamond Gold Textured Bracelet](https://www.1stdibs.com/jewelry/bracelets/more-bracelets/david-webb-diamond-gold-textured-bracelet/id-j_14254272/) | Bracelet | Jewelerette & Co. | $37,000 | 2026-12-12 |
+| [David Webb 18K Yellow Gold Nugget Diamond Articulated Bracelet](https://www.1stdibs.com/jewelry/bracelets/modern-bracelets/david-webb-18k-yellow-gold-nugget-diamond-articulated-bracelet/id-j_15703252/) | Bracelet | The Back Vault | $28,875 | 2026-12-16 |
+| [18K 5.29ctw Emerald & Diamond Clip-On Earrings](https://www.therealreal.com/products/details/jewelry/earrings/clip-on/david-webb-18k-5-29ctw-emerald-diamond-clip-on-earrings-szoo6) | Earrings | The RealReal | $8,187 | 2026-09-18 |
+| [Multistone & Diamond Cocktail Ring](https://www.therealreal.com/products/details/jewelry/rings/cocktail-ring/david-webb-multistone-diamond-cocktail-ring-ts1dl) | Ring | The RealReal | $4,246 | 2026-09-17 |
+| [David Webb Platinum 18K Yellow Gold Double Head Tiger White Enamel Bracelet](https://www.1stdibs.com/jewelry/bracelets/bangles/david-webb-platinum-18k-yellow-gold-double-head-tiger-white-enamel-bracelet/id-j_30582802/) | Bracelet | Greenleaf & Crosby | $95,450 | 2026-12-03 |
+| [David Webb 18k Yellow Gold Green Enamel Ruby Diamond Frog Bracelet](https://www.1stdibs.com/jewelry/bracelets/link-bracelets/david-webb-18k-yellow-gold-green-enamel-ruby-diamond-frog-bracelet/id-j_30712712/) | Bracelet | Greenleaf & Crosby | $63,250 | 2026-12-03 |
+| [David Webb Green-Blue Enamel Emerald Diamond Pendant Brooch](https://www.1stdibs.com/jewelry/brooches/brooches/david-webb-green-blue-enamel-emerald-diamond-pendant-brooch/id-j_23451002/) | Necklace | Greenleaf & Crosby | $39,500 | 2026-09-07 |
+| [David Webb Hammered 18k Yellow Gold Jade Drop Earrings](https://www.1stdibs.com/jewelry/earrings/drop-earrings/david-webb-hammered-18k-yellow-gold-jade-drop-earrings/id-j_29573802/) | Earrings | Greenleaf & Crosby | $39,500 | 2026-12-03 |
+| [David Webb 18K Yellow Gold & Platinum Baroque Pearl and Diamond Cuff Bracelet](https://www.1stdibs.com/jewelry/bracelets/cuff-bracelets/david-webb-18k-yellow-gold-platinum-baroque-pearl-diamond-cuff-bracelet/id-j_26743642/) | Bracelet | The Estate Watch and Jewelry Company | $34,000 | 2026-12-15 |
+| [David Webb 18 Karat Yellow Gold Black Enamel Bracelet](https://www.1stdibs.com/jewelry/bracelets/cuff-bracelets/david-webb-18-karat-yellow-gold-black-enamel-bracelet/id-j_27636812/) | Bracelet | The Estate Watch and Jewelry Company | $28,500 | 2026-08-13 |
+| [David Webb Vintage Rock Crystal, Diamond And Enamel Ring, Circa 1980](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-vintage-rock-crystal-diamond-enamel-ring-circa-1980/id-j_29299612/) | Ring | Moira Fine Jewellery | $23,578 | 2026-12-15 |
+| [David Webb 18kt White Gold Coral and Diamond Dome Cocktail Ring, Circa 1970](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-18kt-white-gold-coral-diamond-dome-cocktail-ring-circa-1970/id-j_28970402/) | Ring | Sperlich Jewelry | $20,260 | 2026-10-30 |
+| [18K Quartz & Diamond Clip-on Earrings](https://www.therealreal.com/products/jewelry/earrings/clip-on/david-webb-18k-quartz-diamond-clip-on-earrings-x0f33) | Earrings | The RealReal | $15,795 | 2026-10-19 |
+| [David Webb Gold Nephrite Jade Panther Ring](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-gold-nephrite-jade-panther-ring/id-j_29573872/) | Ring | Greenleaf & Crosby | $14,500 | 2026-12-03 |
+| [David Webb 18k Yellow Gold Enamel Zebra Earrings](https://www.1stdibs.com/jewelry/earrings/drop-earrings/david-webb-18k-yellow-gold-enamel-zebra-earrings/id-j_30721802/) | Earrings | Greenleaf & Crosby | $11,270 | 2026-12-03 |
+| [18K Twisted Rope Hoops](https://www.therealreal.com/products/details/jewelry/earrings/hoop/david-webb-18k-twisted-rope-hoops-s2rtd) | Earrings | The RealReal | $7,996 | 2026-08-17 |
+| [18K Chevron Clip-On Earrings](https://www.therealreal.com/products/details/jewelry/earrings/clip-on/david-webb-18k-chevron-clip-on-earrings-upm7a) | Earrings | The RealReal | $6,493 | 2026-09-16 |
 | [Important David Webb 18k Gold and Diamond Necklace](https://www.1stdibs.com/jewelry/necklaces/link-necklaces/important-david-webb-18k-gold-diamond-necklace/id-j_31061882/) | Necklace | Tiina Smith Jewelry | $155,000 | 2026-11-03 |
 | [David Webb Carved Emerald and Diamond Bangle](https://legacyvintagejewels.com/products/david-webb-ruby-and-diamond-bracelet-copy) | Bracelet | Legacy Vintage Jewels | $130,000 | 2026-08-07 |
 | [David Webb Ruby, Diamond, Turquoise Necklace](https://legacyvintagejewels.com/products/david-webb-ruby-diamond-turquoise-necklace) | Necklace | Legacy Vintage Jewels | $110,000 | 2026-08-07 |
@@ -144,15 +190,11 @@ _117 dealer listing(s) delisted in the last 28 days — "closed" usually but not
 | [David Webb Rubellite Tourmaline and Enamel Necklace](https://legacyvintagejewels.com/products/david-webb-rubellite-tourmaline-and-enamel-necklace) | Necklace | Legacy Vintage Jewels | $95,000 | 2026-08-07 |
 | [David Webb Diamond Tennis Bracelet 18k Yellow Gold ~19.3ctw 45g Semi Flex Bangle](https://www.1stdibs.com/jewelry/bracelets/tennis-bracelets/david-webb-diamond-tennis-bracelet-18k-yellow-gold-193ctw-45g-semi-flex-bangle/id-j_30635702/) | Bracelet | Cook County Buyers Inc. | $95,000 | 2026-12-11 |
 | [David Webb Vintage 18K Yellow Gold Chain Necklace and Bracelet Set 318.1 Grams](https://www.1stdibs.com/jewelry/necklaces/chain-necklaces/david-webb-vintage-18k-yellow-gold-chain-necklace-bracelet-set-3181-grams/id-j_30300182/) | Bracelet | 47 Jewelry Inc | $86,880 | 2026-12-12 |
-| [David Webb Hammered Pendant Necklace](https://www.1stdibs.com/jewelry/necklaces/link-necklaces/david-webb-hammered-pendant-necklace/id-j_26386522/) | Necklace | Macklowe Gallery Jewelry | $65,000 | 2026-11-16 |
 | [David Webb 18K Yellow Gold White Enamel Necklace](https://www.1stdibs.com/jewelry/necklaces/link-necklaces/david-webb-18k-yellow-gold-white-enamel-necklace/id-j_20234462/) | Necklace | Gems Are Forever | $55,000 | 2026-09-18 |
 | [David Webb Cabochon Turquoise, Ruby and Diamond Leaf Ear Clips](https://legacyvintagejewels.com/products/david-webb-cabochon-turquoise-ruby-and-diamond-leaf-ear-clips) | Earrings | Legacy Vintage Jewels | $55,000 | 2026-12-02 |
-| [David Webb Coral, Diamond & Emerald Ring](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-coral-diamond-emerald-ring/id-j_25900962/) | Ring | 66 mint | $47,850 | 2026-08-31 |
 | [David Webb White Enamel and Diamond Necklace](https://saidiansons.com/products/david-webb-white-enamel-and-diamond-necklace) | Necklace | Saidian & Sons | $45,000 | 2026-08-07 |
-| [David Webb Carved Coral and Diamond Clip Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/david-webb-carved-coral-diamond-clip-earrings/id-j_12842542/) | Earrings | The Back Vault | $39,930 | 2026-10-05 |
 | [Vintage 1970s David Webb Gold Scales Cuff Bracelet](https://ericoriginals.com/products/vintage-1970s-david-webb-gold-scales-cuff-bracelet) | Bracelet | Eric Originals & Antiques | $39,500 | 2026-09-01 |
 | [David Webb Vintage 97.20 Grams Enamel and 18 Karat Yellow Gold Link Bracelet](https://www.1stdibs.com/jewelry/bracelets/link-bracelets/david-webb-vintage-9720-grams-enamel-18-karat-yellow-gold-link-bracelet/id-j_25895032/) | Bracelet | 47 Jewelry Inc | $37,500 | 2026-12-12 |
-| [David Webb Diamond Gold Textured Bracelet](https://www.1stdibs.com/jewelry/bracelets/more-bracelets/david-webb-diamond-gold-textured-bracelet/id-j_14254272/) | Bracelet | Jewelerette & Co. | $37,000 | 2026-12-12 |
 | [David Webb 18K Gold Diamonds Textured Bracelet](https://www.1stdibs.com/jewelry/bracelets/link-bracelets/david-webb-18k-gold-diamonds-textured-bracelet/id-j_27754622/) | Bracelet | Jewelry Grove | $32,500 | 2026-08-26 |
 | [David Webb Enamel and Diamond Earrings](https://saidiansons.com/products/david-webb-enamel-and-diamond-earrings) | Earrings | Saidian & Sons | $30,000 | 2026-08-07 |
 | [Platinum Emerald & Diamond Cocktail Ring](https://www.therealreal.com/products/jewelry/rings/cocktail-ring/david-webb-platinum-emerald-diamond-cocktail-ring-szq9s) | Ring | The RealReal | $27,690 | 2026-08-12 |
@@ -163,12 +205,10 @@ _117 dealer listing(s) delisted in the last 28 days — "closed" usually but not
 | [David Webb Edgy 18K Yellow Gold Unisex Bracelet](https://www.1stdibs.com/jewelry/bracelets/link-bracelets/david-webb-edgy-18k-yellow-gold-unisex-bracelet/id-j_31374822/) | Bracelet | Benchmark of Palm Beach | $16,750 | 2026-12-12 |
 | [18K 2.60ctw Diamond & Enamel Large Octagonal Buckle Cocktail Ring](https://www.therealreal.com/products/jewelry/rings/cocktail-ring/david-webb-18k-2-60ctw-diamond-enamel-large-octagonal-buckle-cocktail-ring-wqc3g) | Ring | The RealReal | $16,500 | 2026-10-08 |
 | [18K Diamond & Enamel Cocktail Ring](https://www.therealreal.com/products/details/jewelry/rings/cocktail-ring/david-webb-18k-diamond-enamel-cocktail-ring-upfl5) | Ring | The RealReal | $15,675 | 2026-09-15 |
-| [18K Azurmalachite & Diamond Clip-On Earrings](https://www.therealreal.com/products/details/jewelry/earrings/clip-on/david-webb-18k-azurmalachite-diamond-clip-on-earrings-s0z6b) | Earrings | The RealReal | $8,925 | 2026-12-12 |
 | [Diamond Aries Zodiac Pendant Necklace](https://www.therealreal.com/products/jewelry/necklaces/pendant-necklace/david-webb-diamond-aries-zodiac-pendant-necklace-xjwxs) | Necklace | The RealReal | $5,645 | 2026-12-01 |
 | [David Webb Turquoise Lapis Lazuli Diamond Necklace](https://www.1stdibs.com/jewelry/necklaces/link-necklaces/david-webb-turquoise-lapis-lazuli-diamond-necklace/id-j_26617312/) | Necklace | NALLY JEWELS | $98,000 | 2026-10-22 |
 | [David Webb Faceted Coral Black Onyx 18k Yellow Gold Necklace](https://www.1stdibs.com/jewelry/necklaces/beaded-necklaces/david-webb-faceted-coral-black-onyx-18k-yellow-gold-necklace/id-j_19912132/) | Necklace | Select Antique Jewelry Inc | $73,338 | 2026-12-11 |
 | [David Webb Colombian Emerald & Diamond Men's Ring](https://www.1stdibs.com/jewelry/rings/band-rings/david-webb-colombian-emerald-diamond-mens-ring/id-j_20095252/) | Ring | Joseph Saidian and Sons | $65,000 | 2026-11-17 |
-| [18K Quartz & Diamond Cuff Bracelet](https://www.therealreal.com/products/details/jewelry/bracelets/cuff/david-webb-18k-quartz-diamond-cuff-bracelet-r6zjj) | Bracelet | The RealReal | $30,000 | 2026-12-01 |
 | [David Webb Hand Made Bracelet Bangle 18k Yellow Gold](https://www.1stdibs.com/jewelry/bracelets/bangles/david-webb-hand-made-bracelet-bangle-18k-yellow-gold/id-j_29887872/) | Bracelet | Select Antique Jewelry Inc | $22,000 | 2026-12-11 |
 | [Coral & Diamond Earclips](https://www.therealreal.com/products/details/jewelry/earrings/earclip/david-webb-coral-diamond-earclips-uyph3) | Earrings | The RealReal | $19,546 | 2026-09-14 |
 | [David Webb 1980's 18K Yellow Gold Vintage Hammered Fancy Twist Link Bracelet](https://www.1stdibs.com/jewelry/bracelets/link-bracelets/david-webb-1980s-18k-yellow-gold-vintage-hammered-fancy-twist-link-bracelet/id-j_31191602/) | Bracelet | Wilson's Estate Jewelry | $19,300 | 2026-12-11 |
@@ -181,13 +221,9 @@ _117 dealer listing(s) delisted in the last 28 days — "closed" usually but not
 | [David Webb Pearl, Sapphire and Diamond Bracelet](https://www.1stdibs.com/jewelry/bracelets/beaded-bracelets/david-webb-pearl-sapphire-diamond-bracelet/id-j_30377002/) | Bracelet | Joseph Saidian and Sons | $65,000 | 2026-11-16 |
 | [Vintage 1960s David Webb Crystal Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/vintage-1960s-david-webb-crystal-earrings/id-j_26878082/) | Earrings | Eric Originals and Antiques LTD | $14,400 | 2026-12-10 |
 | [White Enamel Diamond Bangle](https://www.therealreal.com/products/details/jewelry/bracelets/bangle/david-webb-white-enamel-diamond-bangle-xshrx) | Bracelet | The RealReal | $9,995 | 2026-12-03 |
-| [18K 41.77ctw Amethyst & Diamond Clip on Earrings](https://www.therealreal.com/products/details/jewelry/earrings/clip-on/david-webb-18k-41-77ctw-amethyst-diamond-clip-on-earrings-qniq5) | Earrings | The RealReal | $5,522 | 2026-10-05 |
 | [David Webb Bastille 18K Yellow Gold Diamond Ring](https://thebackvault.com/products/david-webb-bastille-18k-yellow-gold-diamond-ring-j10564) | Ring | The Back Vault | $5,200 | 2026-10-19 |
-| [18K 17.70ctw Diamond Revelry Collar Necklace](https://www.therealreal.com/products/jewelry/necklaces/choker/david-webb-18k-17-70ctw-diamond-revelry-collar-necklace-xm39v) | Necklace | The RealReal | $65,000 | 2026-12-08 |
-| [David Webb Gold Diamond Platinum Vintage Necklace](https://www.1stdibs.com/jewelry/necklaces/choker-necklaces/david-webb-gold-diamond-platinum-vintage-necklace/id-j_9584962/) | Necklace | The Back Vault | $46,160 | 2026-11-16 |
 | [David Webb Large Gold Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/david-webb-large-gold-earrings/id-j_29850792/) | Earrings | Stella Rubin Jewelry | $5,200 | 2026-10-02 |
 | [18K Hammered Cufflinks](https://www.therealreal.com/products/jewelry/cufflinks/david-webb-18k-hammered-cufflinks-uh8k8) | Cufflinks | The RealReal | $2,696 | 2026-08-12 |
-| [David Webb Emerald & Diamond Ring](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-emerald-diamond-ring/id-j_24963432/) | Ring | Legacy Vintage Jewels | $40,000 | 2026-08-25 |
 | [14K Cultured Pearl & Diamond Clip-On Earrings](https://www.therealreal.com/products/jewelry/earrings/clip-on/david-webb-14k-cultured-pearl-diamond-clip-on-earrings-x6mq7) | Earrings | The RealReal | $7,495 | 2026-11-13 |
 | [David Webb Jade and Enamel Earrings](https://saidiansons.com/products/david-webb-jade-and-enamel-earrings) | Earrings | Saidian & Sons | n/a | 2026-08-07 |
 | [David Webb Diamond Gold Platinum Toggle Bracelet](https://oakgem.com/products/david-webb-diamond-gold-platinum-toggle-bracelet) | Bracelet | Oak Gem | $38,500 | 2026-08-07 |
@@ -202,19 +238,12 @@ _117 dealer listing(s) delisted in the last 28 days — "closed" usually but not
 | [18K Emerald Repoussé Alligator Cuff](https://www.therealreal.com/products/details/jewelry/bracelets/cuff/david-webb-18k-emerald-repousse-alligator-cuff-xdsrq) | Bracelet | The RealReal | $35,000 | 2026-11-24 |
 | [Vintage David Webb 18k Yellow Gold and Platinum Diamond Ring](https://www.1stdibs.com/jewelry/rings/engagement-rings/vintage-david-webb-18k-yellow-gold-platinum-diamond-ring/id-j_31327752/) | Ring | Blue Ribbon Rarities | $6,995 | 2026-12-03 |
 | [Vintage David Webb 18k Yellow Gold Textured Ear Clips](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/vintage-david-webb-18k-yellow-gold-textured-ear-clips/id-j_31054392/) | Earrings | Blue Ribbon Rarities | $6,495 | 2026-12-03 |
-| [David Webb Multigem and Diamond Floral Gold Brooch](https://www.1stdibs.com/jewelry/brooches/brooches/david-webb-multigem-diamond-floral-gold-brooch/id-j_29572672/) | Brooch | Legacy Vintage Jewels | $125,000 | 2026-09-03 |
 | [David Webb Pearl, Diamond, Onyx & Rock Crystal Necklace](https://www.1stdibs.com/jewelry/necklaces/pendant-necklaces/david-webb-pearl-diamond-onyx-rock-crystal-necklace/id-j_29659532/) | Necklace | Odeon Collection | $42,000 | 2026-09-08 |
-| [David Webb Emerald Ruby Diamond Gold Platinum Earrings](https://oakgem.com/products/david-webb-emerald-ruby-diamond-gold-platinum-earrings-2) | Earrings | Oak Gem | $23,000 | 2026-08-07 |
-| [David Webb Star Natural Star Sapphire & Diamond Ring](https://www.1stdibs.com/jewelry/rings/cocktail-rings/david-webb-star-natural-star-sapphire-diamond-ring/id-j_24981562/) | Ring | Legacy Vintage Jewels | $20,500 | 2026-08-13 |
 | [David Webb Gem-Set and Diamond Earrings United States, Circa 1970](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/david-webb-gem-set-diamond-earrings-united-states-circa-1970/id-j_28789232/) | Earrings | Odeon Collection | $18,750 | 2026-09-28 |
-| [David Webb Amethyst Diamond Gold Earrings](https://oakgem.com/products/david-webb-amethyst-diamond-gold-earrings) | Earrings | Oak Gem | $18,500 | 2026-08-07 |
-| [David Webb Enamel Diamond Gold Platinum Ring](https://oakgem.com/products/david-webb-enamel-diamond-gold-platinum-ring) | Ring | Oak Gem | $15,500 | 2026-08-07 |
 | [David Webb Enamel Diamond Gold Platinum Hoop Earrings](https://oakgem.com/products/david-webb-enamel-diamond-gold-platinum-hoop-earrings) | Earrings | Oak Gem | $11,500 | 2026-08-07 |
 | [David Webb 18 Karat Yellow Gold and Red Enamel Cufflinks](https://www.1stdibs.com/jewelry/cufflinks/cufflinks/david-webb-18-karat-yellow-gold-red-enamel-cufflinks/id-j_30886542/) | Cufflinks | Tiina Smith Jewelry | $7,500 | 2026-11-20 |
 | [18K Enamel Stud Earrings](https://www.therealreal.com/products/details/jewelry/earrings/stud/david-webb-18k-enamel-stud-earrings-u79ha) | Earrings | The RealReal | $4,584 | 2026-09-04 |
-| [David Webb Enamel Gold Cufflinks](https://oakgem.com/products/david-webb-enamel-gold-cufflinks-1) | Cufflinks | Oak Gem | $2,900 | 2026-08-07 |
 | [David Webb Pearl Amethyst and Chalcedony Necklace](https://www.1stdibs.com/jewelry/necklaces/multi-strand-necklaces/david-webb-pearl-amethyst-chalcedony-necklace/id-j_25791342/) | Necklace | Joseph Saidian and Sons | $55,000 | 2026-10-26 |
-| [David Webb Ruby Diamond Bracelet](https://www.1stdibs.com/jewelry/bracelets/retro-bracelets/david-webb-ruby-diamond-bracelet/id-j_20812622/) | Bracelet | ISKENDERIAN | $133,900 | 2026-08-10 |
 | [18K Quartz & Diamond Cuff Bracelet](https://www.therealreal.com/products/jewelry/bracelets/cuff/david-webb-18k-quartz-diamond-cuff-bracelet-r6zjj) | Bracelet | The RealReal | $33,915 | 2026-08-12 |
 | [18K 2.59ctw Diamond & Enamel Leopard Bracelet](https://www.therealreal.com/products/details/jewelry/bracelets/bangle/david-webb-18k-2-59ctw-diamond-enamel-leopard-bracelet-ruvre) | Bracelet | The RealReal | $31,500 | 2026-08-21 |
 | [David Webb Bunny Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/david-webb-bunny-earrings/id-j_26883682/) | Earrings | Eric Originals and Antiques LTD | $16,100 | 2026-11-16 |
@@ -222,9 +251,6 @@ _117 dealer listing(s) delisted in the last 28 days — "closed" usually but not
 | [18k Yellow Gold Poseidon Cameo Pendant Brooch](https://greenleafcrosby.com/products/david-webb-gold-poseidon-cameo-pendant-brooch) | Necklace | Greenleaf & Crosby | $8,500 | 2026-08-13 |
 | [18K Coral, Enamel & Amethyst Cocktail Ring](https://www.therealreal.com/products/details/jewelry/rings/cocktail-ring/david-webb-18k-coral-enamel-amethyst-cocktail-ring-sgda8) | Ring | The RealReal | $7,776 | 2026-09-01 |
 | [David Webb Emerald and Diamond Earrings](https://www.1stdibs.com/jewelry/earrings/chandelier-earrings/david-webb-emerald-diamond-earrings/id-j_25344112/) | Earrings | Joseph Saidian and Sons | $260,000 | 2026-10-30 |
-| [David Webb Bird Brooch with Sapphire, Emerald, Ruby, and Diamonds](https://www.1stdibs.com/jewelry/brooches/brooches/david-webb-bird-brooch-sapphire-emerald-ruby-diamonds/id-j_25153132/) | Brooch | Legacy Vintage Jewels | $80,000 | 2026-08-12 |
-| [David Webb Carved Jade Diamond and Ruby Seahorse Brooch](https://www.1stdibs.com/jewelry/brooches/brooches/david-webb-carved-jade-diamond-ruby-seahorse-brooch/id-j_29572622/) | Brooch | Legacy Vintage Jewels | $80,000 | 2026-08-18 |
-| [David Webb Carved Jade & Diamond Disc Brooch](https://www.1stdibs.com/jewelry/brooches/brooches/david-webb-carved-jade-diamond-disc-brooch/id-j_25550452/) | Brooch | Legacy Vintage Jewels | $30,000 | 2026-08-19 |
 | [David Webb Three Stone Cabochon and Diamond Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/david-webb-three-stone-cabochon-diamond-earrings/id-j_26293322/) | Earrings | Legacy Vintage Jewels | $15,000 | 2026-10-14 |
 | [18K Textured Link Bracelet](https://www.therealreal.com/products/jewelry/bracelets/link/david-webb-18k-textured-link-bracelet-uxsao) | Bracelet | The RealReal | $12,746 | 2026-08-12 |
 | [David Webb White Enamel Diamond Gold Platinum Skip Bracelet](https://oakgem.com/products/david-webb-white-enamel-diamond-gold-platinum-skip-bracelet) | Bracelet | Oak Gem | $8,500 | 2026-08-07 |
@@ -240,19 +266,6 @@ _117 dealer listing(s) delisted in the last 28 days — "closed" usually but not
 | [David Webb Platinum & 18K Yellow Gold Malachite Door Knockers Earrings](https://thebackvault.com/products/david-webb-platinum-18k-yellow-gold-malachite-door-knockers-earrings-rr8922) | Earrings | The Back Vault | $10,000 | 2026-08-07 |
 | [David Webb Platinum & 18K Yellow Gold Azurmalachite Earrings](https://thebackvault.com/products/david-webb-platinum-18k-yellow-gold-azurmalachite-earrings-rr7648) | Earrings | The Back Vault | $9,700 | 2026-08-07 |
 | [David Webb Oval Hoop Earrings](https://www.1stdibs.com/jewelry/earrings/lever-back-earrings/david-webb-oval-hoop-earrings/id-j_17350342/) | Earrings | Stella Rubin Jewelry | $9,600 | 2026-08-10 |
-| [David Webb Amethyst and 18k Hammered Gold Cuff Bracelet](https://www.1stdibs.com/jewelry/bracelets/cuff-bracelets/david-webb-amethyst-18k-hammered-gold-cuff-bracelet/id-j_30234382/) | Bracelet | Tiina Smith Jewelry | $72,000 | 2026-10-05 |
-| [David Webb Diamond and White Enamel Slice Cuff](https://www.1stdibs.com/jewelry/bracelets/cuff-bracelets/david-webb-diamond-white-enamel-slice-cuff/id-j_30506802/) | Bracelet | Tiina Smith Jewelry | $55,000 | 2026-10-05 |
-| [David Webb Panthere Platinum & 18K White Gold 19.27 cttw Diamond Brooch](https://thebackvault.com/products/david-webb-panthere-platinum-18k-white-gold-19-27-cttw-diamond-brooch-rr4040) | Necklace | The Back Vault | $50,000 | 2026-08-07 |
-| [David Webb 18 Karat Yellow Gold and Pearl Three Zero Ear Clips](https://www.1stdibs.com/jewelry/earrings/drop-earrings/david-webb-18-karat-yellow-gold-pearl-three-zero-ear-clips/id-j_31011972/) | Earrings | Tiina Smith Jewelry | $22,000 | 2026-11-20 |
-| Gold, Platinum, Coral and Diamond Ring | Ring | Sotheby's (Buy Now) | $18,000 | 2026-08-10 |
-| Platinum, Gold, Enamel and Diamond Earclips | Earrings | Sotheby's (Buy Now) | $12,000 | 2026-08-10 |
-| [18K Pearl & Diamond Clip-On Earrings](https://www.therealreal.com/products/details/jewelry/earrings/clip-on/david-webb-18k-pearl-diamond-clip-on-earrings-vdo55) | Earrings | The RealReal | $15,500 | 2026-11-09 |
-| [18K Sapphire Ram Cocktail Ring](https://www.therealreal.com/products/jewelry/rings/cocktail-ring/david-webb-18k-sapphire-ram-cocktail-ring-v9wib) | Ring | The RealReal | $5,950 | 2026-08-12 |
-| [18K Diamond & Enamel Clip-On earrings](https://www.therealreal.com/products/jewelry/earrings/clip-on/david-webb-18k-diamond-enamel-clip-on-earrings-rm3b1) | Earrings | The RealReal | $3,048 | 2026-08-12 |
-| [Liberty Head "Coin" & 1.60ctw Diamond & Pendant Necklace](https://www.therealreal.com/products/jewelry/necklaces/pendant-necklace/david-webb-liberty-head-coin-1-60ctw-diamond-pendant-necklace-u3j88) | Necklace | The RealReal | $30,000 | 2026-08-12 |
-| [18K Coral & Amethyst Clip-On Earrings](https://www.therealreal.com/products/jewelry/earrings/clip-on/david-webb-18k-coral-amethyst-clip-on-earrings-u3j7b) | Earrings | The RealReal | $20,625 | 2026-08-12 |
-| [David Webb Repoussé Gold Lion Cuff Bracelet](https://oakgem.com/products/david-webb-repousse-gold-lion-cuff-bracelet) | Bracelet | Oak Gem | $36,000 | 2026-11-13 |
-| [David Webb Diamond Leaf Earrings](https://www.1stdibs.com/jewelry/earrings/clip-on-earrings/david-webb-diamond-leaf-earrings/id-j_27874372/) | Earrings | Macklowe Gallery Jewelry | $16,500 | 2026-08-17 |
 
 ## Recent Auction Sales (Past 60 Days)
 
